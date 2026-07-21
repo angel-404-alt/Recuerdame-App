@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recuérdame</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <!-- MENÚ -->
+
+    <aside class="menu">
+
+        <h1>📌 Recuérdame</h1>
+
+        <ul>
+
+            <li class="activo">🏠 Inicio</li>
+
+            <li>⏰ Recordatorios</li>
+
+            <li>✅ Tareas</li>
+
+            <li>📝 Notas</li>
+
+            <li>⚙ Configuración</li>
+
+        </ul>
+
+    </aside>
+
+    <!-- CONTENIDO -->
+
+    <main class="contenido">
+
+        <header>
+
+            <h2>Bienvenido</h2>
+
+            <p>Organiza todas tus actividades en un solo lugar.</p>
+
+            <p id="fechaActual"></p>
+
+        </header>
+
+        <!-- BUSCADOR -->
+
+        <div class="buscador">
+
+            <input
+                type="text"
+                id="buscar"
+                placeholder="🔍 Buscar recordatorios...">
+
+            <button id="modoOscuro">
+
+                🌙
+
+            </button>
+
+        </div>
+
+        <!-- DASHBOARD -->
+
+        <section class="tarjetas">
+
+            <div class="card">
+
+                <h3>Recordatorios</h3>
+
+                <span id="totalRecordatorios">0</span>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Tareas</h3>
+
+                <span id="totalTareas">0</span>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Notas</h3>
+
+                <span id="totalNotas">0</span>
+
+            </div>
+
+        </section>
+
+        <!-- RECORDATORIOS -->
+
+        <section class="formulario">
+
+            <h2>Nuevo Recordatorio</h2>
+
+            <input
+                type="text"
+                id="titulo"
+                placeholder="Título">
+
+            <input
+                type="date"
+                id="fecha">
+
+            <input
+                type="time"
+                id="hora">
+
+            <button id="guardar">
+
+                Guardar Recordatorio
+
+            </button>
+
+        </section>
+
+        <section>
+
+            <h2>Mis Recordatorios</h2>
+
+            <div id="lista"></div>
+
+        </section>
+
+        <!-- TAREAS -->
+
+        <section class="formulario">
+
+            <h2>Nueva Tarea</h2>
+
+            <input
+                type="text"
+                id="txtTarea"
+                placeholder="Escribe una tarea">
+
+            <button id="guardarTarea">
+
+                Agregar Tarea
+
+            </button>
+
+        </section>
+
+        <section>
+
+            <h2>Mis Tareas</h2>
+
+            <div id="listaTareas"></div>
+
+        </section>
+
+        <!-- NOTAS -->
+
+        <section class="formulario">
+
+            <h2>Nueva Nota</h2>
+
+            <input
+                type="text"
+                id="tituloNota"
+                placeholder="Título">
+
+            <textarea
+                id="contenidoNota"
+                placeholder="Escribe una nota..."></textarea>
+
+            <button id="guardarNota">
+
+                Guardar Nota
+
+            </button>
+
+        </section>
+
+        <section>
+
+            <h2>Mis Notas</h2>
+
+            <div id="listaNotas"></div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

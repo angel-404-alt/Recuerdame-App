@@ -1,0 +1,441 @@
+/*==============================
+REINICIO
+==============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+}
+
+body{
+    background:#eef2f7;
+    color:#1e293b;
+}
+
+/*==============================
+CONTENEDOR
+==============================*/
+
+.contenedor{
+    display:flex;
+    min-height:100vh;
+}
+
+/*==============================
+MENÚ
+==============================*/
+
+.menu{
+    width:250px;
+    background:#2563eb;
+    color:white;
+    padding:30px 20px;
+}
+
+.menu h1{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.menu ul{
+    list-style:none;
+}
+
+.menu li{
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.menu li:hover{
+    background:#1d4ed8;
+}
+
+.activo{
+    background:#1e40af;
+}
+
+/*==============================
+CONTENIDO
+==============================*/
+
+.contenido{
+    flex:1;
+    padding:35px;
+}
+
+header{
+    margin-bottom:25px;
+}
+
+header h2{
+    font-size:32px;
+}
+
+header p{
+    color:#64748b;
+}
+
+/*==============================
+BUSCADOR
+==============================*/
+
+.buscador{
+    display:flex;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.buscador input{
+    flex:1;
+    padding:14px;
+    border-radius:10px;
+    border:1px solid #d1d5db;
+}
+
+.buscador button{
+    width:70px;
+}
+
+/*==============================
+TARJETAS
+==============================*/
+
+.tarjetas{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.card h3{
+
+    color:#64748b;
+
+    margin-bottom:15px;
+
+}
+
+.card span{
+
+    font-size:36px;
+
+    color:#2563eb;
+
+    font-weight:bold;
+
+}
+
+/*==============================
+FORMULARIOS
+==============================*/
+
+.formulario{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.formulario h2{
+
+    margin-bottom:20px;
+
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:15px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+textarea{
+
+    min-height:120px;
+
+    resize:none;
+
+}
+
+input:focus,
+textarea:focus{
+
+    border-color:#2563eb;
+
+}
+
+/*==============================
+BOTONES
+==============================*/
+
+button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:14px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/*==============================
+RECORDATORIOS
+==============================*/
+
+#lista,
+#listaTareas{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.recordatorio{
+
+    background:white;
+
+    border-left:6px solid #2563eb;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.recordatorio h3{
+
+    margin-bottom:10px;
+
+}
+
+.recordatorio p{
+
+    color:#64748b;
+
+    margin-bottom:6px;
+
+}
+
+.recordatorio button{
+
+    margin-right:10px;
+
+    margin-top:10px;
+
+}
+
+/*==============================
+NOTAS
+==============================*/
+
+#listaNotas{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+
+    gap:20px;
+
+    margin-top:20px;
+
+}
+
+.nota{
+
+    background:#fff8b3;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.nota h3{
+
+    margin-bottom:10px;
+
+}
+
+.nota p{
+
+    white-space:pre-wrap;
+
+    margin-bottom:15px;
+
+}
+
+/*==============================
+MODO OSCURO
+==============================*/
+
+.dark{
+
+    background:#0f172a;
+
+    color:white;
+
+}
+
+.dark .contenido{
+
+    background:#0f172a;
+
+}
+
+.dark .card,
+.dark .formulario,
+.dark .recordatorio,
+.dark .nota{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+.dark input,
+.dark textarea{
+
+    background:#334155;
+
+    color:white;
+
+    border:none;
+
+}
+
+.dark p{
+
+    color:#cbd5e1;
+
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:900px){
+
+.menu{
+
+display:none;
+
+}
+
+.tarjetas{
+
+grid-template-columns:1fr;
+
+}
+
+.contenido{
+
+padding:20px;
+
+}
+
+}
+
+/*=========================
+NOTAS
+=========================*/
+
+.nota{
+
+    background:#fff8b3;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.nota:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.nota small{
+
+    color:#666;
+
+    font-size:12px;
+
+}
